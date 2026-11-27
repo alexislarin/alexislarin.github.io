@@ -26,6 +26,54 @@
             "The challenge was to put the diagram (which could be pretty complex, see the next screen) in a narrow space. After chatting with developers, we came up with some solutions to shrink it but leave it still useful as an overview: auto-layout, grouping multiple connections, converting titles to abbreviations (lucky that automotive engineers are fans of abbreviations).",
         },
       ],
+      "rms-2optimised.png": [
+        {
+          id: "rms-expanded-diagram",
+          anchor: { x: 0.342, y: 0.4 },
+          width: 420,
+          text: "Expanded diagram draws in the same layout and proportions but exposes all the individual ports and connections.",
+        },
+      ],
+      "test-1optimised.png": [
+        {
+          id: "test-set-attention-indicators",
+          anchor: { x: 0.19, y: 0.288 },
+          width: 420,
+          text: "Such indicators across all the product means that items need some work or attention.",
+        },
+        {
+          id: "test-set-creation",
+          anchor: { x: 0.23, y: 0.16 },
+          width: 420,
+          text: "QA engineer creates Test Sets for any requirements container such as Feature or System version.",
+        },
+        {
+          id: "test-set-requirements",
+          anchor: { x: 0.27, y: 0.33 },
+          width: 420,
+          text: "The requirements list and details are available at hand while modifying the Set along with test coverage.",
+        },
+        {
+          id: "test-set-copilot",
+          anchor: { x: 0.62, y: 0.52 },
+          width: 420,
+          text: "Co-pilot creates Tests in the background while new requirements are added for a human to accept or adjust.",
+        },
+      ],
+      "test-2optimised.png": [
+        {
+          id: "test-implementations",
+          anchor: { x: 0.51, y: 0.25 },
+          width: 450,
+          text: "Tests and Steps are abstract since they describe the logic against the requirements. Test Implementation got vehicle specific values like wiring pin numbers or network signals.",
+        },
+        {
+          id: "test-vehicle-context",
+          anchor: { x: 0.77, y: 0.09 },
+          width: 450,
+          text: "Selecting vehicle configuration and software release, which you are working on now, in the top-bar works as a context across the whole product for vehicle specific items.",
+        },
+      ],
     },
     "etoso-data-check": {
       "check-1.png": [
