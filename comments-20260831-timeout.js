@@ -16,7 +16,7 @@
           anchor: { x: 0.338, y: 0.723 },
           width: 390,
           text:
-            "So two levels of requirements with links between them alongside with Systems involved and how they are connected — should be at hand.",
+            "Two levels of requirements with decomposition links between them alongside with Systems involved and how they are connected — should be at hand.",
         },
         {
           id: "rms-diagram-compression",
